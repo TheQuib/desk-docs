@@ -1,0 +1,14 @@
+{
+  "name": "desk-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "lucide-vue-next": "^1.0.0",
+    "vitepress": "^1.6.4"
+  }
+}
