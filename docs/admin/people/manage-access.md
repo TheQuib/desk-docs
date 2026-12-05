@@ -8,7 +8,7 @@ description: "Change what someone can do, or remove their access."
 **Where:** Settings → Users
 :::
 
-<!-- Screenshot: Settings → Users, edit dialog -->
+<Screenshot id="admin-edit-user" alt="A client's details dialog, with Role, Client, Location and All client tickets, and Deactivate, Delete and Save" />
 
 <Steps>
 

@@ -8,7 +8,7 @@ description: "Resend invitations and set when they expire."
 **Where:** Settings → Users → Invitation expiry
 :::
 
-<!-- Screenshot: Settings → Users, Invitation expiry -->
+<Screenshot id="admin-invitation-expiry" alt="The Invitation expiry dialog, set to deactivate unused invitations after 14 days" />
 
 ## Invitation expiry
 

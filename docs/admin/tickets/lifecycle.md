@@ -8,7 +8,7 @@ description: "Set when resolved tickets close."
 **Where:** Settings → Tickets → Lifecycle
 :::
 
-<!-- Screenshot: Settings → Tickets, Lifecycle -->
+<Screenshot id="admin-lifecycle" alt="The Lifecycle card, with Close resolved tickets automatically on and 7 days to wait" />
 
 | Setting | What it does | Default |
 | --- | --- | --- |

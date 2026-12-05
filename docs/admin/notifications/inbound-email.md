@@ -8,7 +8,7 @@ description: "Add replies to tickets, and open new tickets from email."
 **Where:** Settings → Notifications → Inbound email
 :::
 
-<!-- Screenshot: Settings → Notifications, Inbound email -->
+<Screenshot id="admin-inbound-email" alt="The Inbound email card, with receiving options, the inbound address and the shared secret" />
 
 ## Before you start
 

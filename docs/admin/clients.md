@@ -8,7 +8,7 @@ description: "Add the organizations you support, their email domains, and notes.
 **Where:** Settings → Client management
 :::
 
-<!-- Screenshot: Settings → Client management -->
+<Screenshot id="admin-client-form" alt="The Add a client form, with Name, Email domains and Notes" />
 
 | Setting | What it does |
 | --- | --- |

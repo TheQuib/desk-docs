@@ -8,7 +8,7 @@ description: "Set when at-risk emails send."
 **Where:** Settings → SLAs → Reminders
 :::
 
-<!-- Screenshot: Settings → SLAs, Reminders -->
+<Screenshot id="admin-sla-reminders" alt="The Reminders step, with At risk at set to 75% of a target" />
 
 | Setting | What it does | Default |
 | --- | --- | --- |

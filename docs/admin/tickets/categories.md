@@ -8,7 +8,7 @@ description: "Add, reorder, and delete ticket categories."
 **Where:** Settings → Tickets → Categories
 :::
 
-<!-- Screenshot: Settings → Tickets, Categories -->
+<Screenshot id="admin-categories" alt="The Categories card, listing six categories with Edit, Hide and Delete, and a field to add one" />
 
 Category changes save immediately.
 

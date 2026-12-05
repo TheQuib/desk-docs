@@ -8,7 +8,7 @@ description: "Add buildings, sites, or floors your help desk supports."
 **Where:** Settings → Locations
 :::
 
-<!-- Screenshot: Settings → Locations -->
+<Screenshot id="admin-location-form" alt="The Add a location form, with name, client, phone, address, time zone and notes" />
 
 | Setting | What it does |
 | --- | --- |

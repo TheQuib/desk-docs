@@ -8,7 +8,7 @@ description: "Set first response and resolution targets for each priority."
 **Where:** Settings → SLAs → Targets
 :::
 
-<!-- Screenshot: Settings → SLAs, Targets -->
+<Screenshot id="admin-sla-targets" alt="The Targets table, with first response and resolution targets for each priority" />
 
 Enter a number, then choose hours or days. Blank means no target. Targets count business hours unless **24/7** is on.
 

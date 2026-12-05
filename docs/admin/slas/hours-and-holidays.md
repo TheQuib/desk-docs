@@ -8,9 +8,9 @@ description: "Set when business-hours clocks run."
 **Where:** Settings → SLAs
 :::
 
-<!-- Screenshot: Settings → SLAs, Working hours and Holidays -->
-
 ## Working hours
+
+<Screenshot id="admin-working-hours" alt="Working hours, Monday to Friday 9:00 AM to 5:00 PM, with the time zone" />
 
 Business-hours targets count only this time.
 
@@ -20,6 +20,8 @@ Business-hours targets count only this time.
 | Time zone | The time zone for all hours and holidays. | Your browser’s time zone |
 
 ## Holidays
+
+<Screenshot id="admin-holidays" alt="The Holidays step, adding a holiday that repeats by weekday rule" />
 
 Business-hours clocks skip these days. Holidays are optional.
 

@@ -8,7 +8,7 @@ description: "Invite someone, or add them without an email."
 **Where:** Settings → Users
 :::
 
-<!-- Screenshot: Settings → Users, Add someone -->
+<Screenshot id="admin-add-someone" alt="The Add someone dialog, with Email, Name, Role and Email them an invitation now" />
 
 <Steps>
 
