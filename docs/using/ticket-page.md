@@ -7,7 +7,7 @@ description: "See what is on a ticket."
 **Who:** Staff and admins
 :::
 
-<!-- Screenshot: Ticket page -->
+<Screenshot id="using-ticket-page" alt="A ticket page with the conversation and reply box on the left, and the Requester, People, Details, Time, and Email history cards on the right" />
 
 | Part | What it shows |
 | --- | --- |

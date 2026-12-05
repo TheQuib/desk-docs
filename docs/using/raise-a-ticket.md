@@ -8,7 +8,7 @@ description: "Ask your help desk for help."
 **Where:** Tickets → New ticket
 :::
 
-<!-- Screenshot: New ticket form -->
+<Screenshot id="using-new-ticket" alt="The New ticket form with Title, Category, Priority, Description, and Attachments" />
 
 <Steps>
 

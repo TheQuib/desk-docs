@@ -50,6 +50,12 @@ export default {
     { id: 'admin-holidays', path: '/settings/slas', before: [...slaStep(1), { click: 'role=button[name="Weekday rule"]' }], target: 'role=region[name="Holidays"]', viewport: tall },
     { id: 'admin-sla-targets', path: '/settings/slas', before: slaStep(2), target: 'role=region[name="Targets"]', viewport: tall },
     { id: 'admin-sla-reminders', path: '/settings/slas', before: slaStep(3), target: 'role=region[name="Reminders"]' },
+
+    // Using desk. Whole window, so readers see where things are.
+    { id: 'using-ticket-list', path: '/tickets', as: 'staff', viewport: { width: 1024, height: 820 } },
+    { id: 'using-ticket-page', path: '/tickets/1003', as: 'staff' },
+    { id: 'using-new-ticket', path: '/tickets/new', as: 'client', viewport: { width: 1024, height: 720 } },
+    { id: 'using-account', path: '/settings/account', as: 'staff' },
   ],
 } satisfies Manifest
 
