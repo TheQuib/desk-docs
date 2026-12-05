@@ -8,7 +8,7 @@ description: "Send notifications, invitations, and password resets from your own
 **Where:** Settings → Notifications → Outbound email
 :::
 
-<!-- Screenshot: Settings → Notifications, Outbound email -->
+<Screenshot id="admin-outbound-email" alt="The Outbound email card, with Send with, SMTP server settings, sender details and Send test message" />
 
 <Tabs>
 

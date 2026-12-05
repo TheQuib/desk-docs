@@ -8,7 +8,7 @@ description: "Notify people on their phones and computers."
 **Where:** Settings → Notifications → Push notifications
 :::
 
-<!-- Screenshot: Settings → Notifications, Push notifications -->
+<Screenshot id="admin-push" alt="The Push notifications card, with Send push notifications off" />
 
 <Steps>
 

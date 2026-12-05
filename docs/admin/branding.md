@@ -8,7 +8,7 @@ description: "Set your name, color, logo, favicon, and site address."
 **Where:** Settings → Branding
 :::
 
-<!-- Screenshot: Settings → Branding, preview and form -->
+<Screenshot id="admin-branding-preview" alt="The branding preview, showing the app in light and dark" />
 
 The preview updates as you type. It shows the app and sign-in screen, in light and dark.
 

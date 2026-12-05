@@ -8,7 +8,7 @@ description: "Work through setup and turn SLAs on."
 **Where:** Settings → SLAs
 :::
 
-<!-- Screenshot: Settings → SLAs, setup -->
+<Screenshot id="admin-sla-setup" alt="SLA setup, showing its five steps and the first, Working hours" />
 
 <Steps>
 

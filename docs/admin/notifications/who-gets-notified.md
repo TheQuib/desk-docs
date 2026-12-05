@@ -8,7 +8,7 @@ description: "Choose who hears about each ticket event, by email and push."
 **Where:** Settings → Notifications
 :::
 
-<!-- Screenshot: Settings → Notifications, the grid -->
+<Screenshot id="admin-notification-grid" alt="The notification grid: an event in each row, and a column for each group of people" />
 
 Check a box to notify that audience. A dash means that audience can’t be chosen. The defaults are:
 

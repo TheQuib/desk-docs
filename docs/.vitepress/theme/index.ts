@@ -8,11 +8,12 @@ import Tabs from './components/Tabs.vue'
 import Tab from './components/Tab.vue'
 import Update from './components/Update.vue'
 import ReleaseFeed from './components/ReleaseFeed.vue'
+import Screenshot from './components/Screenshot.vue'
 import './style.css'
 
 export default {
   extends: DefaultTheme,
   enhanceApp({ app }) {
-    for (const [name, c] of Object.entries({ Card, CardGroup, Steps, Step, Tabs, Tab, Update, ReleaseFeed })) app.component(name, c)
+    for (const [name, c] of Object.entries({ Card, CardGroup, Steps, Step, Tabs, Tab, Update, ReleaseFeed, Screenshot })) app.component(name, c)
   },
 } satisfies Theme

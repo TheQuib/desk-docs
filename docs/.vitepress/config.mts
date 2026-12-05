@@ -1,6 +1,6 @@
 import { defineConfig, type DefaultTheme } from 'vitepress'
 import type MarkdownIt from 'markdown-it'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { feeds, feedSidebar } from './releases'
 
@@ -152,6 +152,32 @@ function untitledCallouts(md: MarkdownIt) {
   }
 }
 
+/**
+ * Checks every <Screenshot> on a page: it needs an id with an image in public/screenshots/ and alt text.
+ * Problems fail `npm run build`; `npm run dev` shows a placeholder instead.
+ */
+const screenshotDir = docsDir + 'public/screenshots/'
+const screenshotProblems = new Map<string, string[]>()
+const screenshotsUsed = new Set<string>()
+function checkScreenshots(md: MarkdownIt) {
+  md.core.ruler.push('check-screenshots', (state) => {
+    const page = (state.env as any).relativePath
+    if (!page) return
+    const problems: string[] = []
+    for (const [tag] of state.src.matchAll(/<Screenshot\b[^>]*>/g)) {
+      const id = tag.match(/\sid="([^"]*)"/)?.[1]
+      if (!id) problems.push(`${tag} has no id`)
+      else {
+        screenshotsUsed.add(id)
+        if (!existsSync(`${screenshotDir}${id}.png`)) problems.push(`"${id}" has no image. Add it to screenshots/shots.ts and run npm run screenshots.`)
+      }
+      if (!/\salt="[^"]+"/.test(tag)) problems.push(`"${id}" has no alt text`)
+    }
+    if (problems.length) screenshotProblems.set(page, problems)
+    else screenshotProblems.delete(page)
+  })
+}
+
 export default defineConfig({
   title: 'Desk Docs',
   description: 'Documentation for the Desk ticketing app.',
@@ -162,8 +188,18 @@ export default defineConfig({
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   markdown: {
     config(md) {
-      md.use(pageHeader).use(untitledCallouts)
+      md.use(pageHeader).use(untitledCallouts).use(checkScreenshots)
     },
+  },
+  buildEnd() {
+    const unused = existsSync(screenshotDir)
+      ? readdirSync(screenshotDir).filter((f) => f.endsWith('.png') && !screenshotsUsed.has(f.replace(/(\.dark)?\.png$/, '')))
+      : []
+    if (unused.length) console.warn(`\nNo page uses these screenshots:\n  ${unused.join('\n  ')}`)
+    if (screenshotProblems.size) {
+      const list = [...screenshotProblems].map(([page, problems]) => `${page}\n  ${problems.join('\n  ')}`).join('\n')
+      throw new Error(`Screenshot problems:\n${list}`)
+    }
   },
   themeConfig: {
     logo: '/favicon.svg',

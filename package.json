@@ -5,10 +5,13 @@
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
-    "preview": "vitepress preview docs"
+    "preview": "vitepress preview docs",
+    "screenshots": "node --env-file-if-exists=screenshots/.env screenshots/capture.ts",
+    "demo-data": "node --env-file-if-exists=screenshots/.env screenshots/demo-data.ts"
   },
   "devDependencies": {
     "lucide-vue-next": "^1.0.0",
+    "playwright": "^1.65.2",
     "vitepress": "^1.6.4"
   }
 }
