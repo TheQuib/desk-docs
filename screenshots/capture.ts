@@ -122,7 +122,7 @@ async function openPage(browser: Browser, shot: Shot, theme: Theme): Promise<Pag
 /** Signs in once per account and reuses the cookies for every later shot. */
 async function session(browser: Browser, name: string) {
   if (!sessions.has(name)) {
-    const context = await browser.newContext({ baseURL: baseUrl, locale: 'en-US', timezoneId: manifest.timezone })
+    const context = await browser.newContext({ baseURL: baseUrl, viewport: manifest.viewport, locale: 'en-US', timezoneId: manifest.timezone })
     const page = await context.newPage()
     try {
       await run(page, manifest.login, manifest.accounts[name])
@@ -176,7 +176,8 @@ async function run(page: Page, steps: Step[], account?: Account) {
     else if ('click' in step) await page.locator(step.click).click()
     else if ('clickIfVisible' in step) {
       const target = page.locator(step.clickIfVisible)
-      if (await target.waitFor({ state: 'visible', timeout: 2000 }).then(() => true, () => false)) await target.click()
+      // A toast can slide in and leave on its own, so a click that misses is fine.
+      if (await target.waitFor({ state: 'visible', timeout: 2000 }).then(() => true, () => false)) await target.click({ timeout: 5000 }).catch(() => {})
     }
     else if ('hover' in step) await page.locator(step.hover).hover()
     else if ('fill' in step) await page.locator(step.fill).fill(fill(step.value))

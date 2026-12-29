@@ -5,10 +5,10 @@ description: "Send notifications, invitations, and password resets from your own
 
 ::: info
 **Who:** Admins  
-**Where:** Settings → Notifications → Outbound email
+**Where:** Settings → Notifications → Email
 :::
 
-<Screenshot id="admin-outbound-email" alt="The Outbound email card, with Send with, SMTP server settings, sender details and Send test message" />
+<Screenshot id="admin-outbound-email" alt="The Email tab, with Outbound email, Sender and Test email" />
 
 <Tabs>
 
@@ -33,7 +33,7 @@ Enter **From name**, **From address**, and **Reply-to address**.
 </Step>
 <Step title="Save, then send a test">
 
-Select **Send test message**.
+Under **Test email**, enter your address in **Send to**, then select **Send**.
 
 </Step>
 
@@ -70,7 +70,7 @@ Turn on **Send notification emails**, and set **Send with** to Microsoft 365. En
 </Step>
 <Step title="Save, then send a test">
 
-Select **Send test message**.
+Under **Test email**, enter your address in **Send to**, then select **Send**.
 
 </Step>
 

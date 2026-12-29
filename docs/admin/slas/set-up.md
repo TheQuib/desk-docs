@@ -41,7 +41,7 @@ Applies to tickets raised from now on.
 </Steps>
 
 ::: tip
-New tickets show an SLA card.
+New tickets show an **SLA** section on the ticket page.
 :::
 
 ## Related

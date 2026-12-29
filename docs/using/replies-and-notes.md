@@ -10,31 +10,31 @@ description: "Reply to a requester, or leave a note for your team."
 
 <Steps>
 
-<Step title="Write your reply">
+<Step title="Open the reply box">
 
-Markdown is supported. Add files if you need to.
+Select **Reply to** and the requester’s name. For an internal note, select **Note**.
 
 </Step>
-<Step title="Choose Internal note, if needed">
+<Step title="Write your reply">
 
-Internal notes aren’t shown to the requester or emailed.
+Markdown is supported. Select **+** to add files, mention someone, or enter time spent. Internal notes aren’t shown to the requester or emailed.
 
 </Step>
 <Step title="Send it">
 
-Use the table below.
+Select **Send**, or **Save** for a note.
 
 </Step>
 
 </Steps>
 
-| Button | What it does |
+| Control | What it does |
 | --- | --- |
-| Send reply | Sends the reply. |
-| Send and resolve | Sends the reply and resolves the ticket. |
-| Send and close | Sends the reply and closes the ticket. It’s under **More send options**. |
-| Send and reopen | Sends the reply and reopens a resolved or closed ticket. |
-| Save note | Saves the internal note. The same options apply. |
+| Send | Sends the reply. |
+| Save | Saves the internal note. |
+| Resolve | Turn it on before sending to resolve the ticket too. |
+| Close when sent | Under **+**. Closes the ticket in place of resolving it. |
+| Reopen | Shows on a resolved or closed ticket. Turn it on before sending to reopen it. |
 
 ## Related
 

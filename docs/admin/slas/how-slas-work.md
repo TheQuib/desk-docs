@@ -30,8 +30,8 @@ Tickets raised after SLAs are turned on. Internal tickets have none.
 
 ## Where staff see them
 
-- A badge on the ticket list
-- An **SLA** card on the ticket page
+- An **SLA** column on the ticket list
+- An **SLA** section on the ticket page
 - The **SLA at risk or overdue** filter
 - The **SLA due soonest** sort
 

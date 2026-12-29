@@ -5,10 +5,10 @@ description: "Notify people on their phones and computers."
 
 ::: info
 **Who:** Admins turn it on. Each person then turns it on for each device.  
-**Where:** Settings → Notifications → Push notifications
+**Where:** Settings → Notifications → Push
 :::
 
-<Screenshot id="admin-push" alt="The Push notifications card, with Send push notifications off" />
+<Screenshot id="admin-push" alt="The Push notifications settings, with Send push notifications off" />
 
 <Steps>
 

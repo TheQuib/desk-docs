@@ -10,11 +10,11 @@ description: "Log time with a reply, or on its own."
 
 ## With a reply
 
-In the reply box, enter **Time spent**.
+In the reply box, select **+**, then enter **Time spent**.
 
 ## On its own
 
-In the **Time** card, select **Log time**.
+In the **Time** section, select **Log time**.
 
 ## Durations
 

@@ -8,7 +8,9 @@ description: "Add the organizations you support, their email domains, and notes.
 **Where:** Settings → Client management
 :::
 
-<Screenshot id="admin-client-form" alt="The Add a client form, with Name, Email domains and Notes" />
+<Screenshot id="admin-client-form" alt="The Add a client dialog, with Name, Email domains and Notes" />
+
+Select **Add client**. Select a client to change it.
 
 | Setting | What it does |
 | --- | --- |
@@ -20,7 +22,7 @@ Each domain can belong to only one client. Staff and admin accounts are never as
 
 ## Assign existing accounts
 
-When accounts at a new domain have no client, the form offers **Assign**. Select it to add them to this client.
+When accounts at a new domain have no client, the client’s dialog offers **Assign**. Select it to add them to this client.
 
 ## Related
 

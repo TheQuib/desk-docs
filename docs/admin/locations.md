@@ -8,7 +8,9 @@ description: "Add buildings, sites, or floors your help desk supports."
 **Where:** Settings → Locations
 :::
 
-<Screenshot id="admin-location-form" alt="The Add a location form, with name, client, phone, address, time zone and notes" />
+<Screenshot id="admin-location-form" alt="The Add a location dialog, with name, client, phone, address, time zone and notes" />
+
+Select **Add location**. Select a location to change it.
 
 | Setting | What it does |
 | --- | --- |
@@ -17,7 +19,7 @@ description: "Add buildings, sites, or floors your help desk supports."
 | Phone | Optional. |
 | Address | Street address, Address line 2, City, State or region, Postal code, and Country. |
 | Notes | Access instructions, parking, and on-site contacts. |
-| Shown | Hidden locations stay on existing tickets but aren’t offered for new ones. |
+| Hide | In a location’s dialog. Hidden locations stay on existing tickets but aren’t offered for new ones. |
 
 People without a client can only be assigned to shared locations.
 
