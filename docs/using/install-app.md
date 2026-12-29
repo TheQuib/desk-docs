@@ -5,7 +5,7 @@ description: "Install desk on your phone or computer, and turn on notifications.
 
 ::: info
 **Who:** Everyone  
-**Where:** Settings → Account → App and notifications
+**Where:** Settings → Account → This device
 :::
 
 ## Install
@@ -14,7 +14,7 @@ description: "Install desk on your phone or computer, and turn on notifications.
 
 <Tab title="Chrome and Edge">
 
-Select **Install app** in **Settings → Account**.
+Select **Install app** in **Settings → Account → This device**.
 
 </Tab>
 <Tab title="iPhone and iPad">

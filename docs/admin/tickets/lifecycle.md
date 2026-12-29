@@ -5,10 +5,10 @@ description: "Set when resolved tickets close."
 
 ::: info
 **Who:** Admins  
-**Where:** Settings → Tickets → Lifecycle
+**Where:** Settings → Tickets → Closing
 :::
 
-<Screenshot id="admin-lifecycle" alt="The Lifecycle card, with Close resolved tickets automatically on and 7 days to wait" />
+<Screenshot id="admin-lifecycle" alt="The Closing settings, with Close resolved tickets automatically on and 7 days to wait" />
 
 | Setting | What it does | Default |
 | --- | --- | --- |

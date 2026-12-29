@@ -19,7 +19,7 @@ description: "See what each status and priority means, and change them."
 | Resolved | Fixed. |
 | Closed | Finished. |
 
-A public staff reply moves an Open ticket to Awaiting reply. A reply reopens a resolved or closed ticket.
+A public staff reply moves an Open ticket to Awaiting reply. The ticket list shows it as **Awaiting requester**. A reply reopens a resolved or closed ticket.
 
 ## Priorities
 

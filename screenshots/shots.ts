@@ -2,6 +2,8 @@ import type { Manifest, Step } from './types.ts'
 
 const env = process.env
 const tall = { width: 1024, height: 1200 }
+// For tables that scroll sideways at 1024px.
+const wide = { width: 1440, height: 1200 }
 
 export default {
   login: [
@@ -32,18 +34,19 @@ export default {
 
   shots: [
     // Admin guide. Each shot becomes docs/public/screenshots/<id>.png.
-    { id: 'admin-client-form', path: '/settings/clients', target: card('Add a client'), viewport: tall },
-    { id: 'admin-location-form', path: '/settings/locations', target: card('Add a location'), viewport: tall },
+    { id: 'admin-client-form', path: '/settings/clients', before: [{ click: 'role=button[name="Add client"]' }], target: 'role=dialog', viewport: tall },
+    { id: 'admin-location-form', path: '/settings/locations', before: [{ click: 'role=button[name="Add location"]' }], target: 'role=dialog', viewport: tall },
     { id: 'admin-add-someone', path: '/settings/users', before: [{ click: 'role=button[name="Add someone"]' }], target: 'role=dialog' },
     { id: 'admin-edit-user', path: '/settings/users', before: [{ click: 'role=button[name=/^Priya Shah/]' }], target: 'role=dialog', viewport: tall },
     { id: 'admin-invitation-expiry', path: '/settings/users', before: [{ click: 'role=button[name="Invitation expiry"]' }], target: 'role=dialog' },
-    { id: 'admin-lifecycle', path: '/settings/tickets', target: card('Lifecycle') },
-    { id: 'admin-categories', path: '/settings/tickets', target: card('Categories') },
-    { id: 'admin-branding-preview', path: '/settings/branding', target: card('Preview') },
-    { id: 'admin-outbound-email', path: '/settings/notifications', target: card('Outbound email'), viewport: tall },
-    { id: 'admin-push', path: '/settings/notifications', target: card('Push notifications') },
-    { id: 'admin-inbound-email', path: '/settings/notifications', target: card('Inbound email') },
-    { id: 'admin-notification-grid', path: '/settings/notifications', target: card('Notifications') },
+    { id: 'admin-lifecycle', path: '/settings/tickets/closing', target: section('Closing') },
+    { id: 'admin-categories', path: '/settings/tickets', target: section('Categories'), viewport: wide },
+    { id: 'admin-branding-preview', path: '/settings/branding', target: section('Preview') },
+    // The Email tab: Outbound email, Sender and Test email.
+    { id: 'admin-outbound-email', path: '/settings/notifications/email', target: '[data-tab="email"]', viewport: { width: 1024, height: 1600 } },
+    { id: 'admin-push', path: '/settings/notifications/push', target: section('Push notifications') },
+    { id: 'admin-inbound-email', path: '/settings/notifications/inbound', target: section('Inbound email') },
+    { id: 'admin-notification-grid', path: '/settings/notifications', target: section('Who gets notified'), viewport: wide },
     // SLA setup keeps each step in the browser until "Turn on SLAs", so Next saves nothing.
     { id: 'admin-sla-setup', path: '/settings/slas', before: slaStep(0), target: 'main', viewport: { width: 1024, height: 640 } },
     { id: 'admin-working-hours', path: '/settings/slas', before: slaStep(0), target: 'role=region[name="Working hours"]', viewport: tall },
@@ -66,7 +69,7 @@ function slaStep(n: number): Step[] {
   return steps
 }
 
-/** A settings card, found by its title. Desk's settings pages put each section in one. */
-function card(title: string) {
-  return `.card:has(h2:text-is("${title}"))`
+/** A group of settings, with its title and card, found by its name. */
+function section(title: string) {
+  return `role=region[name="${title}"s]`
 }

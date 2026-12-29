@@ -5,7 +5,7 @@ description: "Choose who hears about each ticket event, by email and push."
 
 ::: info
 **Who:** Admins  
-**Where:** Settings → Notifications
+**Where:** Settings → Notifications → Who gets notified
 :::
 
 <Screenshot id="admin-notification-grid" alt="The notification grid: an event in each row, and a column for each group of people" />

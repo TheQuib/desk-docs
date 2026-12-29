@@ -1,6 +1,6 @@
 ---
 title: "Ticket list"
-description: "Find tickets with tiles, filters, and search."
+description: "Find tickets with views, filters, and search."
 ---
 
 ::: info
@@ -8,20 +8,21 @@ description: "Find tickets with tiles, filters, and search."
 **Where:** Tickets
 :::
 
-<Screenshot id="using-ticket-list" alt="The Tickets page with the Open, Awaiting reply, Unassigned, and Assigned to me tiles, search, Filters, and a list of tickets" />
+<Screenshot id="using-ticket-list" alt="The Tickets page with the Active, Open, Awaiting reply, Unassigned, and Assigned to me views and their counts, search, Filters, and a table of tickets" />
 
-## Tiles
+## Views
 
-Select a tile to show those tickets. Select it again to turn it off.
+Select a view to show those tickets. Each shows how many there are.
 
-| Tile | Shows |
+| View | Shows |
 | --- | --- |
+| Active | Tickets that aren't resolved or closed. |
 | Open | Tickets in Open. |
 | Awaiting reply | Tickets in Awaiting reply. |
 | Unassigned | Tickets with no assignee that aren't resolved or closed. |
 | Assigned to me | Your tickets that aren't resolved or closed. |
 
-The **Internal** page has no **Awaiting reply** tile.
+The **Internal** page has no **Awaiting reply** view.
 
 ## Search
 
@@ -32,6 +33,8 @@ Search by title, number, or requester.
 Select **Filters** to filter by status, assignment, client, category, or SLA. Filters in use appear as chips. Select a chip to remove it.
 
 ## Sort
+
+With SLAs on, choose an order under **Sort**.
 
 | Sort | Shows first |
 | --- | --- |

@@ -10,4 +10,4 @@ Contact whoever set up this help desk.
 - What you did and what you saw
 - The ticket number, if there is one
 - The error from [Email activity](/admin/notifications/email-activity), if it’s about email
-- The release shown at the bottom of the sidebar
+- The release shown in your account menu

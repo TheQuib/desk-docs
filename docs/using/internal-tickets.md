@@ -10,7 +10,7 @@ description: "Tickets only your team can see."
 
 ## Raise an internal ticket
 
-On the new ticket form, check **Internal**.
+On the new ticket form, turn on **Internal**.
 
 ## What is different
 

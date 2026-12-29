@@ -21,9 +21,9 @@ Lists email still in the queue. Notifications usually send within seconds.
 
 ## Activity list
 
-Lists every email sent and received, newest first. Filter by **Direction** and status, or search by address, subject, or error.
+Lists every email sent and received, newest first. Choose **All**, **Sent**, **Received**, or **Needs attention**, or search by address, subject, or error.
 
-Choose **Needs attention** to show only failures and refused email.
+**Needs attention** shows only failures and refused email.
 
 ## Related
 

@@ -8,7 +8,7 @@ description: "Add replies to tickets, and open new tickets from email."
 **Where:** Settings → Notifications → Inbound email
 :::
 
-<Screenshot id="admin-inbound-email" alt="The Inbound email card, with receiving options, the inbound address and the shared secret" />
+<Screenshot id="admin-inbound-email" alt="The Inbound email settings, with receiving options, the inbound address and the shared secret" />
 
 ## Before you start
 
@@ -31,7 +31,7 @@ With **Open a new ticket from email that is not a reply** on, new email opens a 
 </Step>
 <Step title="Set the Reply-to address">
 
-Under **Outbound email**, enter your inbound address.
+On the **Email** tab, under **Sender**, enter your inbound address as the **Reply-to address**.
 
 </Step>
 <Step title="Send a test">
